@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-app: #FAF9F7;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3F1ED;
+  --border-hairline: #E5E2DC;
+  --text-primary: #202124;
+  --text-secondary: #737373;
+  --accent-primary: #7955B5;
+  --accent-primary-hover: #6745A1;
+  --accent-soft-pink: #F5EAF2;
+  --accent-soft-purple: #F1ECF8;
+  --emergency-red: #DC2626;
+  --emergency-soft: #FEF2F2;
+  --map-bg: #EFECE6;
+  --map-road: #FFFFFF;
+  --map-arterial: #E2DDD4;
+  --map-park: #E3EDE4;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-app: #111318;
+  --bg-surface: #1A1D24;
+  --bg-subtle: #232732;
+  --border-hairline: #2E3342;
+  --text-primary: #F3F4F6;
+  --text-secondary: #A1A1AA;
+  --accent-primary: #9D7CD8;
+  --accent-primary-hover: #B194E6;
+  --accent-soft-pink: #2D1F2A;
+  --accent-soft-purple: #251F35;
+  --emergency-red: #EF4444;
+  --emergency-soft: #2E1719;
+  --map-bg: #151922;
+  --map-road: #2A303E;
+  --map-arterial: #343C4E;
+  --map-park: #1B2823;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  transition: background-color 150ms ease, color 150ms ease;
+}
